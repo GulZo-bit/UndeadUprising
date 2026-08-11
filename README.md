@@ -1,4 +1,8 @@
 # Undead Uprising
+
+### Play the game
+[Download the latest Windows build](../../releases/latest)
+
 First person horde shooter in the style of Call of Duty Zombies and Left 4 Dead.
 Developed in Unreal Engine 5. Coded using Blueprint by a team of three, myself included.
 
